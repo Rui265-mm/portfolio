@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Game Planner Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #222222;
+      --sub: #555555;
+      --accent: #d94e4e;
+      --border: #e2e5ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: #1f2430;
+      color: #fff;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0.05em;
+    }
+    header p {
+      margin: 0;
+      color: #cbd2e0;
+      font-size: 14px;
+    }
+    main {
+      max-width: 900px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      font-size: 20px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+      margin-bottom: 20px;
+    }
+    .profile-box, .work-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .tag {
+      background: #f0f2f6;
+      color: #333;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: bold;
+    }
+    .work-title {
+      font-size: 22px;
+      margin: 4px 0 12px;
+    }
+    .media-placeholder {
+      background: #eef1f6;
+      border: 2px dashed #c5ccd8;
+      border-radius: 8px;
+      padding: 32px 16px;
+      text-align: center;
+      color: var(--sub);
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      background: #fafafa;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    .spec-item strong {
+      display: block;
+      color: var(--accent);
+      font-size: 12px;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 20px 0 8px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: var(--sub);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>〇〇 〇〇 / Game Planner Portfolio</h1>
+    <p>ゲームプランナー志望 | 企画立案・レベルデザイン・Unityプロトタイプ制作</p>
+  </header>
+
+  <main>
+    <!-- プロフィール -->
+    <section>
+      <h2>About Me</h2>
+      <div class="profile-box">
+        <p><strong>志望職種：</strong>ゲームプランナー（企画・仕様設計）</p>
+        <p>「短時間で直感的にルールが分かり、思わず何度もやり直したくなる体験」をテーマに企画立案とUnityでのプロトタイプ制作を行っています。</p>
+        <p><strong>使用ツール：</strong>Unity (C#) / GitHub / アイデア出し・UIラフ作成</p>
+      </div>
+    </section>
+
+    <!-- 作品一覧 -->
+    <section>
+      <h2>Works（企画・プロトタイプ）</h2>
+
+      <article class="work-card">
+        <div class="tag-list">
+          <span class="tag">個人制作</span>
+          <span class="tag">企画・仕様設計</span>
+          <span class="tag">Unityプロトタイプ</span>
+          <span class="tag">カジュアルアクション</span>
+        </div>
+
+        <h3 class="work-title">弐、お祈り（仮）</h3>
+        <p><strong>コンセプト：</strong>「純真な気持ちで連打し、邪念が浮かんだらピタッと止める」緩急型お祈りアクション</p>
+
+        <!-- 画像や動画を置く場所 -->
+        <div class="media-placeholder">
+          ここに「手書きの企画イラスト」や「Unityプロトタイプのプレイ画面スクショ・動画」を配置<br>
+          （例：&lt;img src="images/inori_concept.jpg" alt="企画書" style="max-width:100%;"&gt;）
+        </div>
+
+        <div class="spec-grid">
+          <div class="spec-item">
+            <strong>ジャンル</strong>
+            反射神経・連打アクション
+          </div>
+          <div class="spec-item">
+            <strong>想定プレイ時間</strong>
+            1プレイ 約8〜15秒（ランダム変動）
+          </div>
+          <div class="spec-item">
+            <strong>担当範囲</strong>
+            企画立案 / UIラフ設計 / Unity実装
+          </div>
+        </div>
+
+        <h3>企画の狙い・面白さの設計</h3>
+        <ul>
+          <li><strong>「連打の気持ちよさ」と「止める緊張感」の両立：</strong>単調な連打作業にならないよう、ランダムなタイミングで「邪念モード」へ切り替わる仕組みを導入しました。</li>
+          <li><strong>誤操作ペナルティによる駆け引き：</strong>邪念モード中は純真度が少しずつ下がるうえ、うっかりクリックすると大きく減少する仕様にし、切り替え瞬間の判断力を問う設計にしました。</li>
+          <li><strong>一目で状態が分かるUI演出：</strong>純真モードと邪念モードで吹き出しとテキスト表示を即座に切り替え、直感的に状況が伝わるよう工夫しました。</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 〇〇 〇〇
+  </footer>
+
+</body>
+</html>
